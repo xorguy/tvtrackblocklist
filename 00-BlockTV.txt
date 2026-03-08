@@ -1,0 +1,9 @@
+! Title: TV Tracking Blocklist
+! Source: https://raw.githubusercontent.com/xorguy/tvtrackblocklist/master/00-BlockTV.txt
+! Home: https://github.com/xorguy/tvtrackblocklist
+! Contribute: https://github.com/xorguy/tvtrackblocklist/issues
+
+||stats.sxp.smartclip.net^
+||ad.sxp.smartclip.net^
+||stats.hbbtv.smartclip.net^
+||scheduler.hbbtv.smartclip.net^
